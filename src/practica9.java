@@ -20,7 +20,6 @@ public class practica9 {
             System.out.println("No existe el directorio");
         }
 
-
     }
 
 
