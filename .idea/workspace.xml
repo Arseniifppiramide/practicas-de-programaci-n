@@ -1,9 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8505f741-39c2-4bff-96e2-d599d13cd216" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/practica9.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000001057" />
+      <entry key="S2" value="1.000570296579401" />
+      <entry key="S5" value="1.0504011990186264" />
+      <entry key="S10" value="1.2253781325827866" />
+      <entry key="S30" value="2.2014126601428705" />
+      <entry key="S60" value="5.1032088973888445" />
+      <entry key="M2" value="11.78987534644308" />
+      <entry key="M5" value="33.53692479589326" />
+      <entry key="M10" value="59.86804354390863" />
+      <entry key="M15" value="75.08183573027416" />
+      <entry key="M30" value="95.72787118958874" />
+      <entry key="H1" value="108.7410404737691" />
+      <entry key="H2" value="116.06514189629094" />
+      <entry key="H4" value="119.9528983120606" />
+      <entry key="D1" value="123.3141226540683" />
+      <entry key="W1" value="123.90173537899751" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="9.227339584606639E-29" />
+      <entry key="MS500" value="2.4720213584502514E-6" />
+      <entry key="S2" value="0.04345831313539265" />
+      <entry key="S5" value="0.38268851075957555" />
+      <entry key="S10" value="0.8527818267431918" />
+      <entry key="S30" value="1.5579791498142064" />
+      <entry key="S60" value="2.094573649134897" />
+      <entry key="M2" value="3.358461197978018" />
+      <entry key="M5" value="6.844166105725766" />
+      <entry key="M10" value="9.793292825000472" />
+      <entry key="M15" value="11.203506256352817" />
+      <entry key="M30" value="12.91459735749074" />
+      <entry key="H1" value="13.905210947658007" />
+      <entry key="H2" value="14.438850254303054" />
+      <entry key="H4" value="14.715889800428714" />
+      <entry key="D1" value="14.952148852809632" />
+      <entry key="W1" value="14.993151778910574" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.008373230176064794" />
+      <entry key="MS500" value="0.38421938484795626" />
+      <entry key="S2" value="0.8176599106659098" />
+      <entry key="S5" value="1.2787744648975683" />
+      <entry key="S10" value="1.9490942309059278" />
+      <entry key="S30" value="3.6754393371063183" />
+      <entry key="S60" value="7.120504477532518" />
+      <entry key="M2" value="15.069699238059075" />
+      <entry key="M5" value="40.31274735234566" />
+      <entry key="M10" value="69.61238258236541" />
+      <entry key="M15" value="86.24802163796164" />
+      <entry key="M30" value="108.62096407666532" />
+      <entry key="H1" value="122.63467404012158" />
+      <entry key="H2" value="130.4979808340998" />
+      <entry key="H4" value="134.66572460859243" />
+      <entry key="D1" value="138.26575269569014" />
+      <entry key="W1" value="138.89481283797318" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
   <component name="ProjectId" id="3NH1bQgcSgaFbYHYEtF5kRwHV1C" />
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;last_opened_file_path&quot;: &quot;/home/estudiante/Escritorio/PROG inteliJ&quot;
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.practica9.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "Arsenii",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/estudiante/Escritorio/PROG inteliJ",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/estudiante/Escritorio/Practicas/src/Main.java"
   }
-}</component>
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Unnamed" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="practica9" />
+      <module name="Practicas" />
+      <option name="PROGRAM_PARAMETERS" value="$USER_HOME$/Documentos" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8505f741-39c2-4bff-96e2-d599d13cd216" name="Changes" comment="" />
+      <created>1796889250176</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796889250176</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
 </project>
