@@ -1,9 +1,146 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectId" id="3NH1bQgcSgaFbYHYEtF5kRwHV1C" />
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;last_opened_file_path&quot;: &quot;/home/estudiante/Escritorio/PROG inteliJ&quot;
+  <component name="ChangeListManager">
+    <list default="true" id="75a12864-431c-40d4-b5b8-ae7afc246ef8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/Practica9.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "David-Marti-Ausaberri"
   }
-}</component>
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Arseniifppiramide/practicas-de-programaci-n.git",
+    "accountId": "1d1f1b45-75fe-499d-a403-519deba5a45f"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.8167408057588683" />
+      <entry key="MS500" value="2.613397224890826" />
+      <entry key="S2" value="3.0755371515013934" />
+      <entry key="S5" value="4.858541091573466" />
+      <entry key="S10" value="7.95119262286368" />
+      <entry key="S30" value="13.540336864464606" />
+      <entry key="S60" value="16.037326506302605" />
+      <entry key="M2" value="18.246221326711005" />
+      <entry key="M5" value="21.746101626263133" />
+      <entry key="M10" value="24.161407862047323" />
+      <entry key="M15" value="25.24119604962005" />
+      <entry key="M30" value="26.507309049993125" />
+      <entry key="H1" value="27.22245186656952" />
+      <entry key="H2" value="27.603028763843195" />
+      <entry key="H4" value="27.799413028132605" />
+      <entry key="D1" value="27.966272442582287" />
+      <entry key="W1" value="27.995174458795862" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="4.3087102686606746E-198" />
+      <entry key="S2" value="6.614629856046224E-50" />
+      <entry key="S5" value="3.3494643486024944E-20" />
+      <entry key="S10" value="3.292421858008093E-10" />
+      <entry key="S30" value="0.002492636626706272" />
+      <entry key="S60" value="0.16303701186202318" />
+      <entry key="M2" value="1.551143070710143" />
+      <entry key="M5" value="7.162240252849169" />
+      <entry key="M10" value="12.603849264071146" />
+      <entry key="M15" value="15.336372257592542" />
+      <entry key="M30" value="18.740190478143706" />
+      <entry key="H1" value="20.749563623382183" />
+      <entry key="H2" value="21.842755389537114" />
+      <entry key="H4" value="22.413120418864278" />
+      <entry key="D1" value="22.901017930483782" />
+      <entry key="W1" value="22.985830789406055" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.7917291982270132" />
+      <entry key="MS500" value="2.6061613836455653" />
+      <entry key="S2" value="3.0733655543657794" />
+      <entry key="S5" value="4.856628425077954" />
+      <entry key="S10" value="7.948643236472346" />
+      <entry key="S30" value="13.54056477455976" />
+      <entry key="S60" value="16.195461994208245" />
+      <entry key="M2" value="19.77953377257465" />
+      <entry key="M5" value="28.87630386292121" />
+      <entry key="M10" value="36.73723205123136" />
+      <entry key="M15" value="40.55488427559336" />
+      <entry key="M30" value="45.23367364822585" />
+      <entry key="H1" value="47.96437130384026" />
+      <entry key="H2" value="49.4417634241514" />
+      <entry key="H4" value="50.210471301754474" />
+      <entry key="D1" value="50.86693930326323" />
+      <entry key="W1" value="50.9809549121744" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="3NH1bQgcSgaFbYHYEtF5kRwHV1C" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.Practica9.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/estudiante/Documentos/InterfacesProgramacion",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Practica9" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="Practica9" />
+      <module name="Practicas" />
+      <option name="PROGRAM_PARAMETERS" value="$USER_HOME$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="75a12864-431c-40d4-b5b8-ae7afc246ef8" name="Changes" comment="" />
+      <created>1796889444219</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796889444219</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
 </project>
