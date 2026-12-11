@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8505f741-39c2-4bff-96e2-d599d13cd216" name="Changes" comment="" />
+    <list default="true" id="8505f741-39c2-4bff-96e2-d599d13cd216" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/practica10.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,61 +25,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2933218735239576" />
-      <entry key="MS500" value="3.321341203743966" />
-      <entry key="S2" value="6.237892581564352" />
-      <entry key="S5" value="10.419620187215843" />
-      <entry key="S10" value="14.882383301615363" />
-      <entry key="S30" value="21.30133458840867" />
-      <entry key="S60" value="25.562595186178932" />
-      <entry key="M2" value="32.724769350419045" />
-      <entry key="M5" value="54.54939342196417" />
-      <entry key="M10" value="81.42132877208718" />
-      <entry key="M15" value="97.2187556691591" />
-      <entry key="M30" value="118.91032710770838" />
-      <entry key="H1" value="132.71001678417448" />
-      <entry key="H2" value="140.515137595299" />
-      <entry key="H4" value="144.66872938941205" />
-      <entry key="D1" value="148.26543919627778" />
-      <entry key="W1" value="148.89474756932785" />
+      <entry key="MS100" value="1.0000000000000016" />
+      <entry key="MS500" value="1.0010790668796874" />
+      <entry key="S2" value="1.1812433541098564" />
+      <entry key="S5" value="1.5050156494586577" />
+      <entry key="S10" value="1.7106445310129796" />
+      <entry key="S30" value="1.8923820090977148" />
+      <entry key="S60" value="1.944727895235089" />
+      <entry key="M2" value="2.0404400220162504" />
+      <entry key="M5" value="7.557118521448124" />
+      <entry key="M10" value="31.07702243493109" />
+      <entry key="M15" value="54.79220332126694" />
+      <entry key="M30" value="100.6163105065525" />
+      <entry key="H1" value="138.34174610894513" />
+      <entry key="H2" value="162.78940631110842" />
+      <entry key="H4" value="176.7418055325363" />
+      <entry key="D1" value="189.36092700595285" />
+      <entry key="W1" value="191.6205641829861" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.7896831921722238E-171" />
-      <entry key="MS500" value="7.089117094875458E-35" />
-      <entry key="S2" value="3.1802250027105844E-9" />
-      <entry key="S5" value="5.353026790944999E-4" />
-      <entry key="S10" value="0.031894436477352406" />
-      <entry key="S30" value="0.521019494826965" />
-      <entry key="S60" value="1.2112723446289813" />
-      <entry key="M2" value="2.553956042298956" />
-      <entry key="M5" value="6.134084783873793" />
-      <entry key="M10" value="9.271358126181438" />
-      <entry key="M15" value="10.801822556170592" />
-      <entry key="M30" value="12.68096808264941" />
-      <entry key="H1" value="13.778862017620773" />
-      <entry key="H2" value="14.373101651176464" />
-      <entry key="H4" value="14.68234650745169" />
-      <entry key="D1" value="14.946463147072382" />
-      <entry key="W1" value="14.992337175072624" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.844903673626542E-203" />
+      <entry key="S5" value="1.7152491831625341E-81" />
+      <entry key="S10" value="5.709247039848773E-41" />
+      <entry key="S30" value="6.326185768639341E-14" />
+      <entry key="S60" value="4.2207126437661774E-7" />
+      <entry key="M2" value="0.001507597504597534" />
+      <entry key="M5" value="0.3134574318748694" />
+      <entry key="M10" value="2.0958382170093586" />
+      <entry key="M15" value="4.0084207749243514" />
+      <entry key="M30" value="7.724858664647569" />
+      <entry key="H1" value="10.754306690686434" />
+      <entry key="H2" value="12.697991448328612" />
+      <entry key="H4" value="13.800274847197931" />
+      <entry key="D1" value="14.792916757709419" />
+      <entry key="W1" value="14.970237160275172" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2683872483625072" />
-      <entry key="MS500" value="3.3095906706018288" />
-      <entry key="S2" value="6.232387418375508" />
-      <entry key="S5" value="10.416134489981179" />
-      <entry key="S10" value="14.90666769460795" />
-      <entry key="S30" value="21.792963878086233" />
-      <entry key="S60" value="26.728451258092957" />
-      <entry key="M2" value="35.218542191320445" />
-      <entry key="M5" value="60.622067031141576" />
-      <entry key="M10" value="90.64626211805793" />
-      <entry key="M15" value="107.98454241652661" />
-      <entry key="M30" value="131.57015288491473" />
-      <entry key="H1" value="146.4773931643497" />
-      <entry key="H2" value="154.88224857024642" />
-      <entry key="H4" value="159.34801600796206" />
-      <entry key="D1" value="163.21138316791055" />
-      <entry key="W1" value="163.887010348279" />
+      <entry key="MS100" value="6.205281521997842E-7" />
+      <entry key="MS500" value="0.05750050446319342" />
+      <entry key="S2" value="0.599670466167483" />
+      <entry key="S5" value="1.165400315720128" />
+      <entry key="S10" value="1.510267410327218" />
+      <entry key="S30" value="1.816794380075575" />
+      <entry key="S60" value="1.9056787970355178" />
+      <entry key="M2" value="2.0220455682128504" />
+      <entry key="M5" value="7.859101294306294" />
+      <entry key="M10" value="33.15774777209928" />
+      <entry key="M15" value="58.78394948237298" />
+      <entry key="M30" value="108.32646594780235" />
+      <entry key="H1" value="149.08611664610896" />
+      <entry key="H2" value="175.48160184490564" />
+      <entry key="H4" value="190.53894784023603" />
+      <entry key="D1" value="204.15328647851825" />
+      <entry key="W1" value="206.59072083310556" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -91,24 +94,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "Application.practica9.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/estudiante/Escritorio/PROG inteliJ",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "/home/estudiante/Escritorio/Practicas/src/Main.java"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.practica9.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/estudiante/Escritorio/PROG inteliJ&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/estudiante/Escritorio/Practicas/src/Main.java&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="Args[0]" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="practica9" />
