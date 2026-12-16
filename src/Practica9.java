@@ -7,13 +7,13 @@ import java.io.File;
 public class Practica9 {
 
     public static void main(String[] args) {
-        if (args.length == 0){
+        if (args.length == 0) {
             System.out.println("Debes indicar la ruta al directorio");
             return;
         }
         File directorio = new File(args[0]);
 
-        if (!directorio.exists() || !directorio.isDirectory()){
+        if (!directorio.exists() || !directorio.isDirectory()) {
 
             System.out.println("El directorio no existe o debes crear un directorio");
 
@@ -26,16 +26,15 @@ public class Practica9 {
             return;
         }
 
-        for (File elemento : contenido){
+        for (File elemento : contenido) {
 
-            if (elemento.isDirectory()){
+            if (elemento.isDirectory()) {
                 System.out.println("[DIR] " + elemento.getName());
-            }else {
+            } else {
                 System.out.println("[ARCHIVO] " + elemento.getName());
             }
 
         }
 
     }
-
 }

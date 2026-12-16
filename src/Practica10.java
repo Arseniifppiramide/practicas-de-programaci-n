@@ -17,7 +17,7 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.StandardCopyOption;
 
-        public class practica10 {
+        public class Practica10 {
 
             public static void copiarArchivo(String origen, String destino, boolean reemplazar)
                     throws IOException {
