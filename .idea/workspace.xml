@@ -5,8 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8505f741-39c2-4bff-96e2-d599d13cd216" name="Changes" comment="">
+<<<<<<< HEAD
       <change afterPath="$PROJECT_DIR$/src/practica10.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+=======
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Practica9.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Practica9.java" afterDir="false" />
+>>>>>>> b3cbe44878b14247fba5740a350ec0b82b00e87d
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,6 +31,7 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
+<<<<<<< HEAD
       <entry key="MS100" value="1.000061035198274" />
       <entry key="MS500" value="1.1519954203495029" />
       <entry key="S2" value="1.9183854065341182" />
@@ -42,10 +49,30 @@
       <entry key="H4" value="288.22612150666333" />
       <entry key="D1" value="319.30246972956263" />
       <entry key="W1" value="325.032827328104" />
+=======
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0002899789351247" />
+      <entry key="S5" value="1.1425148055735714" />
+      <entry key="S10" value="2.130934561511918" />
+      <entry key="S30" value="5.506528747498592" />
+      <entry key="S60" value="7.422002502832155" />
+      <entry key="M2" value="10.405597108481684" />
+      <entry key="M5" value="27.634809544589558" />
+      <entry key="M10" value="60.07835824922614" />
+      <entry key="M15" value="90.01544659568583" />
+      <entry key="M30" value="157.15918590684333" />
+      <entry key="H1" value="224.6640716772458" />
+      <entry key="H2" value="274.68865656845134" />
+      <entry key="H4" value="305.47345368629806" />
+      <entry key="D1" value="334.7163799973306" />
+      <entry key="W1" value="340.09299137494077" />
+>>>>>>> b3cbe44878b14247fba5740a350ec0b82b00e87d
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
+<<<<<<< HEAD
       <entry key="S2" value="9.277004279168064E-116" />
       <entry key="S5" value="9.704292640083878E-47" />
       <entry key="S10" value="9.869691242054968E-24" />
@@ -80,6 +107,42 @@
       <entry key="H4" value="303.76237906330465" />
       <entry key="D1" value="336.8631827783181" />
       <entry key="W1" value="342.96933068238224" />
+=======
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="4.435508697943847E-180" />
+      <entry key="S10" value="2.903266763998783E-90" />
+      <entry key="S30" value="2.3437501336963514E-30" />
+      <entry key="S60" value="2.569037654906976E-15" />
+      <entry key="M2" value="1.1761907298271596E-7" />
+      <entry key="M5" value="0.007129441471132728" />
+      <entry key="M10" value="0.3160794229313558" />
+      <entry key="M15" value="1.1357052061795243" />
+      <entry key="M30" value="4.1118446520566385" />
+      <entry key="H1" value="7.846129928435765" />
+      <entry key="H2" value="10.846049178437237" />
+      <entry key="H4" value="12.754281716293253" />
+      <entry key="D1" value="14.599854409338302" />
+      <entry key="W1" value="14.942168836595288" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="7.359666917057863E-5" />
+      <entry key="MS500" value="0.14906360904132895" />
+      <entry key="S2" value="0.6216490542803039" />
+      <entry key="S5" value="0.9691185542294044" />
+      <entry key="S10" value="2.039850921918701" />
+      <entry key="S30" value="5.47489951720877" />
+      <entry key="S60" value="7.405958216071514" />
+      <entry key="M2" value="10.397158851531138" />
+      <entry key="M5" value="27.636747432303228" />
+      <entry key="M10" value="60.38811472947438" />
+      <entry key="M15" value="91.14296012562325" />
+      <entry key="M30" value="161.26086598041903" />
+      <entry key="H1" value="232.5015710596552" />
+      <entry key="H2" value="285.52900134353183" />
+      <entry key="H4" value="318.22444615999353" />
+      <entry key="D1" value="349.3156161782124" />
+      <entry key="W1" value="355.0350700434179" />
+>>>>>>> b3cbe44878b14247fba5740a350ec0b82b00e87d
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -96,6 +159,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Args[0].executor": "Run",
     "Application.Main.executor": "Run",
     "Application.practica10.executor": "Run",
     "Application.practica9.executor": "Run",
@@ -116,9 +180,9 @@
 }]]></component>
   <component name="RunManager">
     <configuration name="Args[0]" type="Application" factoryName="Application">
-      <option name="MAIN_CLASS_NAME" value="practica9" />
+      <option name="MAIN_CLASS_NAME" value="Practica9" />
       <module name="Practicas" />
-      <option name="PROGRAM_PARAMETERS" value="$PROJECT_DIR$/.." />
+      <option name="PROGRAM_PARAMETERS" value="$USER_HOME$/Documentos" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
