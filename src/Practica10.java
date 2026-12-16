@@ -12,57 +12,38 @@
 
 
 
-import java.io.File;
 import java.io.IOException;
-import java.nio.file.Files;
-import java.nio.file.StandardCopyOption;
+import java.nio.file.*;
 
-        public class Practica10 {
+public class Practica10 {
 
-            public static void copiarArchivo(String origen, String destino, boolean reemplazar)
-                    throws IOException {
+    public static void copiarArchivo(String origen, String destino, boolean reemplazar)
+            throws IOException {
 
-                File archivoOrigen = new File(origen);
-                File archivoDestino = new File(destino);
+        Path pOrigen = Paths.get(origen);
+        Path pDestino = Paths.get(destino);
 
-                if (!archivoOrigen.exists() || !archivoOrigen.isFile()) {
-                    throw new IOException("El archivo de origen no existe");
-                }
-
-                if (archivoDestino.isDirectory()) {
-                    archivoDestino = new File(archivoDestino, archivoOrigen.getName());
-                }
-
-                if (archivoDestino.exists() && !reemplazar) {
-                    throw new IOException("El archivo de destino ya existe");
-                }
-
-                if (reemplazar) {
-                    Files.copy(
-                            archivoOrigen.toPath(),
-                            archivoDestino.toPath(),
-                            StandardCopyOption.REPLACE_EXISTING
-                    );
-                } else {
-                    Files.copy(
-                            archivoOrigen.toPath(),
-                            archivoDestino.toPath()
-                    );
-                }
-
-                System.out.println("Archivo copiado correctamente");
-            }
-
-
-            public static void main(String[] args) {
-
-                try {
-                    copiarArchivo("archivo.txt", "copias/", false);
-
-                } catch (IOException e) {
-                    System.out.println(e.getMessage());
-                }
-
-            }
-
+        if (!Files.isRegularFile(pOrigen)) {
+            throw new IOException("El archivo de origen no existe");
         }
+
+        if (Files.isDirectory(pDestino)) {
+            pDestino = pDestino.resolve(pOrigen.getFileName());
+        }
+
+        if (Files.exists(pDestino) && !reemplazar) {
+            throw new FileAlreadyExistsException(pDestino.toString());
+        }
+
+        Files.copy(pOrigen, pDestino, StandardCopyOption.REPLACE_EXISTING);
+    }
+
+    public static void main(String[] args) {
+        try {
+            copiarArchivo("archivo.txt", "copias/", false);
+            System.out.println("Archivo copiado correctamente");
+        } catch (IOException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+    }
+}
